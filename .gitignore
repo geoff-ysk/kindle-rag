@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment
+backend/.env
+
+# Generated indexes & database (run ingest.py to rebuild)
+backend/bm25_index.pkl
+backend/chroma_db/
+
+# Raw data (personal Kindle highlights)
+backend/data/
+
+# Logs
+backend/ingest.log
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
